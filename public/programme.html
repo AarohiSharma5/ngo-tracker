@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Programme ledger · SevaChain</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/css/app.css" />
+  </head>
+  <body>
+    <div id="topbar"></div>
+    <main class="wrap">
+      <div id="header"></div>
+      <div id="stats" class="grid cols-4" style="margin: 18px 0"></div>
+      <section id="flow" class="card" style="margin-bottom: 16px"></section>
+      <div class="grid side">
+        <div class="grid" style="gap: 16px">
+          <section id="milestones" class="card"></section>
+          <section id="ledger" class="card"></section>
+        </div>
+        <div class="grid" style="gap: 16px">
+          <section id="risk" class="card"></section>
+          <section id="compliance" class="card"></section>
+          <section id="donations" class="card"></section>
+          <section id="parties" class="card"></section>
+          <section id="notes" class="card"></section>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/js/programme.js"></script>
+  </body>
+</html>

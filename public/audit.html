@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Audit &amp; compliance · SevaChain</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/css/app.css" />
+  </head>
+  <body>
+    <div id="topbar"></div>
+    <main class="wrap">
+      <div class="hero" style="margin-bottom: 18px">
+        <h1>Audit &amp; compliance console</h1>
+        <p>
+          Read-only access to the whole network for statutory auditors, donors' auditors and the FCRA and CSR
+          regulators. Verification recomputes every block hash, Merkle root, transaction hash and digital signature
+          from the stored data, and re-hashes every evidence file on disk against the hash anchored on chain. Nothing
+          here is taken on trust.
+        </p>
+      </div>
+      <div id="verification" class="grid cols-4" style="margin-bottom: 18px"></div>
+      <div class="grid side">
+        <div class="grid" style="gap: 16px">
+          <section id="issues" class="card"></section>
+          <section id="risk" class="card"></section>
+          <section id="explorer" class="card"></section>
+        </div>
+        <div class="grid" style="gap: 16px">
+          <section id="tamper" class="card"></section>
+          <section id="findings" class="card"></section>
+          <section id="vendors" class="card"></section>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/js/audit.js"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "sevachain",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blockchain-based fund traceability system for NGO programmes, from donor to beneficiary (prototype)",
+  "type": "module",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "reset": "node server/reset.js"
+  },
+  "dependencies": {}
+}

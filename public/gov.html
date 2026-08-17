@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NGO console · SevaChain</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/css/app.css" />
+  </head>
+  <body>
+    <div id="topbar"></div>
+    <main class="wrap">
+      <div class="hero" style="margin-bottom: 18px">
+        <h1>NGO operations console</h1>
+        <p>
+          Sign in with any identity on the network — funder, head office, chapter, field office, implementing partner,
+          vendor, auditor or regulator — and you will be shown exactly the actions your role is allowed to take. Every
+          action is signed with that identity's private key and sealed into a block, so the ledger shows who did what
+          and when, permanently.
+        </p>
+      </div>
+      <div class="grid side">
+        <div id="panels" class="grid" style="gap: 16px"></div>
+        <div class="grid" style="gap: 16px">
+          <section id="identity" class="card"></section>
+          <section id="snapshot" class="card"></section>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/js/gov.js"></script>
+  </body>
+</html>

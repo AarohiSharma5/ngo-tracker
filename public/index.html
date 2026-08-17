@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SevaChain · NGO fund transparency portal</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/css/app.css" />
+  </head>
+  <body>
+    <div id="topbar"></div>
+    <main class="wrap">
+      <section class="hero">
+        <h1>Follow every rupee you donate</h1>
+        <p>
+          Each programme runs on a permissioned ledger shared by the funder, the NGO's head office, its state chapter
+          and field offices, the implementing partners on the ground, the vendors they pay, independent monitors,
+          the statutory auditor and the regulator. Every donation, grant tranche, utilisation claim, field verification
+          and payment is a signed, hash-linked transaction that no single office can quietly rewrite.
+        </p>
+        <div id="network" class="grid cols-4" style="margin-top: 18px"></div>
+      </section>
+
+      <div class="card" style="margin-bottom: 18px">
+        <div class="search">
+          <input id="q" type="search" placeholder="Search by programme, theme, place, funder or NGO…" />
+        </div>
+      </div>
+
+      <div id="programmes" class="grid cols-2"></div>
+    </main>
+    <script type="module" src="/js/portal.js"></script>
+  </body>
+</html>
